@@ -10,6 +10,12 @@ You draw a curve, cover it with rectangles, and add up their areas. That is nume
 
 The same machinery answers a physics question: if you know the speed at every moment, the distance travelled is the area under the curve.
 
+## What It Will Look Like
+
+![A curve with rectangles under it](example.png)
+
+*The picture below is one possible result: the curve with ten rectangles under it. The gaps and the overshoots you can see are the reason the sum is not exact.*
+
 ## Why This Project Is Yours
 
 You wrote about mathematical analysis, integration and formal proofs, about space and time in theoretical physics, and about puzzles that have exactly one right answer. This project is the practical side of that: a definition turned into an algorithm, a proof replaced by a measured error, and a table that tells you whether the method is honest. Magic and Dungeons & Dragons also live here — dice are a distribution, and a distribution is an area.
